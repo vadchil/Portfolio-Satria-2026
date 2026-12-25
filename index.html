@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satria Fadhil Muhammad | Full-Stack Web Developer</title>
+  <meta name="description" content="Portofolio Satria Fadhil Muhammad, Full-Stack Web Developer yang mengembangkan aplikasi web dengan Laravel dan Next.js, dari layanan surat desa hingga sistem distribusi lisensi digital.">
+  <meta name="author" content="Satria Fadhil Muhammad">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Satria Fadhil Muhammad | Full-Stack Web Developer">
+  <meta property="og:description" content="Aplikasi web dengan Laravel dan Next.js, dari layanan surat desa sampai sistem penjualan lisensi digital.">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+  <!-- Shared SVG symbol definitions extracted from FigCraft Dairy-Portfolio -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="sym-brand" viewBox="0 0 32 27">
+        <path d="M8.819 5.596L1.3 13.115L8.819 20.633M22.781 5.596L30.3 13.115L22.781 20.633M19.559 1.3L12.041 24.93" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-hex" viewBox="0 0 28 33">
+        <path d="M1.9 9.16L14 16.42L26.1 9.16M14 16.42V30.94M7.95 5.53L20.05 12.79V18.84M1.9 9.16L14 1.9L26.1 9.16V23.68L14 30.94L1.9 23.68V9.16Z" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-db" viewBox="0 0 22 24">
+        <path d="M3 5.263V15.413C3 19.763 18.95 19.763 18.95 15.413V5.263M3 10.338C3 14.688 18.95 14.688 18.95 10.338M3 5.263C3 0.912 18.95 0.912 18.95 5.263C18.95 9.613 3 9.613 3 5.263Z" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-code" viewBox="0 0 32 28">
+        <path d="M10.462 5.173L2 13.635L10.462 22.096M21.038 5.173L29.5 13.635L21.038 22.096M18.923 2L12.577 25.269" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-city" viewBox="0 0 36 35">
+        <path d="M2.3 32.344H33.65M6.219 28.425H29.731M8.831 16.669V24.506M17.975 16.669V24.506M27.119 16.669V24.506M2.3 12.75L17.975 2.3L33.65 12.75H2.3Z" fill="none" stroke="#FFFFFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-pc" viewBox="0 0 30 28">
+        <path d="M7.385 25.696H22.465M14.925 20.31V24.619M2 16.002H27.85M2 2H27.85V20.31H2V2Z" fill="none" stroke="#FFFFFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-edu" viewBox="0 0 38 30">
+        <path d="M8.846 16.462V24.077C15.615 29.154 22.385 29.154 29.154 24.077V16.462M35.5 12.654V25.346M2.5 11.385L19 2.5L35.5 11.385L19 20.269L2.5 11.385Z" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-check" viewBox="0 0 26 20">
+        <path d="M2 10.381L9.333 17.714L24 2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-sparkle" viewBox="0 0 12 10.4">
+        <path d="M12 5.2L7.6 6.1L9 10.4L6 7.1L3 10.4L4.4 6.1L0 5.2L4.4 4.3L3 0L6 3.3L9 0L7.6 4.3L12 5.2Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="sym-menu" viewBox="0 0 18 13">
+        <path d="M1.2 1.2H12.2M1.2 6.2H16.2M1.2 11.2H9.2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-close" viewBox="0 0 14 14">
+        <path d="M1 1L13 13M13 1L1 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-chevron" viewBox="0 0 9 16">
+        <path d="M1 1L8 8L1 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-tick-green" viewBox="0 0 13 11">
+        <path d="M1.2 5.2L5.2 9.2L11.2 1.2" fill="none" stroke="#13835C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <!-- Compact navbar icons (shown when navbar morphs on scroll) -->
+      <symbol id="sym-nav-proyek" viewBox="0 0 20 20">
+        <rect x="2.5" y="2.5" width="6.2" height="6.2" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <rect x="11.3" y="2.5" width="6.2" height="6.2" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <rect x="2.5" y="11.3" width="6.2" height="6.2" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <rect x="11.3" y="11.3" width="6.2" height="6.2" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </symbol>
+      <symbol id="sym-nav-pengalaman" viewBox="0 0 20 20">
+        <rect x="2.4" y="6" width="15.2" height="11.2" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M7.1 6V4.4C7.1 3.4 7.9 2.6 8.9 2.6H11.1C12.1 2.6 12.9 3.4 12.9 4.4V6M2.8 10.6H17.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-nav-pendidikan" viewBox="0 0 20 20">
+        <path d="M1.8 7.8L10 3.6L18.2 7.8L10 12L1.8 7.8ZM5 9.6V13.8C7.8 16 12.2 16 15 13.8V9.6M17.4 8.5V14.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-nav-keahlian" viewBox="0 0 20 20">
+        <path d="M2.5 6.8L10 3L17.5 6.8L10 10.6L2.5 6.8ZM2.5 10.4L10 14.2L17.5 10.4M2.5 13.9L10 17.7L17.5 13.9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="sym-nav-profil" viewBox="0 0 20 20">
+        <circle cx="10" cy="6.6" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M3.4 17.2C4.2 14.1 6.8 12.4 10 12.4C13.2 12.4 15.8 14.1 16.6 17.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Floating Pill Header & Navigation -->
+  <header class="site-header">
+    <nav class="nav-pill" id="main-nav-pill" aria-label="Navigasi utama">
+      <a class="brand-link" href="#beranda" aria-label="Satria - Kembali ke beranda">
+        <svg class="brand-mark" width="30" height="25" aria-hidden="true" focusable="false">
+          <use href="#sym-brand"/>
+        </svg>
+        <span class="brand-name-wrap"><span class="brand-name">satria</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li>
+          <a class="nav-link" href="#proyek" aria-label="Proyek" title="Proyek">
+            <svg class="nav-link-icon" width="19" height="19" aria-hidden="true" focusable="false"><use href="#sym-nav-proyek"/></svg>
+            <span class="nav-link-label-wrap"><span class="nav-link-label">Proyek</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#pengalaman" aria-label="Pengalaman" title="Pengalaman">
+            <svg class="nav-link-icon" width="19" height="19" aria-hidden="true" focusable="false"><use href="#sym-nav-pengalaman"/></svg>
+            <span class="nav-link-label-wrap"><span class="nav-link-label">Pengalaman</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#pendidikan" aria-label="Pendidikan" title="Pendidikan">
+            <svg class="nav-link-icon" width="19" height="19" aria-hidden="true" focusable="false"><use href="#sym-nav-pendidikan"/></svg>
+            <span class="nav-link-label-wrap"><span class="nav-link-label">Pendidikan</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#keahlian" aria-label="Keahlian" title="Keahlian">
+            <svg class="nav-link-icon" width="19" height="19" aria-hidden="true" focusable="false"><use href="#sym-nav-keahlian"/></svg>
+            <span class="nav-link-label-wrap"><span class="nav-link-label">Keahlian</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="nav-link" href="#profil" aria-label="Profil" title="Profil">
+            <svg class="nav-link-icon" width="19" height="19" aria-hidden="true" focusable="false"><use href="#sym-nav-profil"/></svg>
+            <span class="nav-link-label-wrap"><span class="nav-link-label">Profil</span></span>
+          </a>
+        </li>
+      </ul>
+
+      <a class="nav-cta" href="#kontak">Kontak</a>
+
+      <button
+        type="button"
+        class="menu-trigger"
+        id="menu-open-btn"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Buka menu navigasi"
+      >
+        <span>Menu</span>
+        <svg width="16" height="12" aria-hidden="true" focusable="false">
+          <use href="#sym-menu"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Overlay (matches FigCraft Frame "Menu" 2898) -->
+  <div
+    class="mobile-menu"
+    id="mobile-menu"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Menu navigasi"
+    hidden
+  >
+    <div class="mobile-menu-inner">
+      <div class="nav-pill mobile-menu-bar">
+        <a class="brand-link" href="#beranda" data-close-menu aria-label="Satria - Kembali ke beranda">
+          <svg class="brand-mark" width="30" height="25" aria-hidden="true" focusable="false">
+            <use href="#sym-brand"/>
+          </svg>
+          <span class="brand-name">satria</span>
+        </a>
+        <button
+          type="button"
+          class="menu-close-btn"
+          id="menu-close-btn"
+          aria-label="Tutup menu"
+        >
+          <svg width="14" height="14" aria-hidden="true" focusable="false">
+            <use href="#sym-close"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-menu-list" aria-label="Navigasi seluler">
+        <a class="mobile-menu-row" href="#proyek" data-close-menu>
+          <span>Proyek</span>
+          <svg width="9" height="16" aria-hidden="true" focusable="false"><use href="#sym-chevron"/></svg>
+        </a>
+        <a class="mobile-menu-row" href="#pengalaman" data-close-menu>
+          <span>Pengalaman</span>
+          <svg width="9" height="16" aria-hidden="true" focusable="false"><use href="#sym-chevron"/></svg>
+        </a>
+        <a class="mobile-menu-row" href="#pendidikan" data-close-menu>
+          <span>Pendidikan</span>
+          <svg width="9" height="16" aria-hidden="true" focusable="false"><use href="#sym-chevron"/></svg>
+        </a>
+        <a class="mobile-menu-row" href="#keahlian" data-close-menu>
+          <span>Keahlian</span>
+          <svg width="9" height="16" aria-hidden="true" focusable="false"><use href="#sym-chevron"/></svg>
+        </a>
+        <a class="mobile-menu-row" href="#profil" data-close-menu>
+          <span>Profil</span>
+          <svg width="9" height="16" aria-hidden="true" focusable="false"><use href="#sym-chevron"/></svg>
+        </a>
+
+        <a class="mobile-menu-cta" href="#kontak" data-close-menu>Kontak</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="konten">
+    <!-- SECTION 1: BERANDA / HERO -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <!-- Desktop Floating Cards (matches FigCraft Portofolio • 1440) -->
+        <div class="hero-collage hero-collage--desktop" aria-hidden="true">
+          <!-- Top Left: Profil UHex -->
+          <div class="float-card card-uhex">
+            <div class="uhex-medal">
+              <span class="icon-badge icon-badge--hex icon-badge--44">
+                <svg width="24" height="28"><use href="#sym-hex"/></svg>
+              </span>
+            </div>
+            <p class="card-uhex-title">UHex</p>
+            <p class="card-uhex-sub">Produk digital</p>
+            <a class="card-uhex-pill" href="https://uhex.my.id/" target="_blank" rel="noopener noreferrer" tabindex="-1">uhex.my.id</a>
+          </div>
+
+          <!-- Mid Left: Lisensi 600+ -->
+          <div class="float-card card-lisensi">
+            <svg class="card-lisensi-sparkle" width="26" height="23"><use href="#sym-sparkle"/></svg>
+            <p class="card-lisensi-num">600+</p>
+            <p class="card-lisensi-sub">lisensi terjual</p>
+          </div>
+
+          <!-- Top Right: Migrasi SIAKAD -->
+          <div class="float-card card-siakad">
+            <p class="card-siakad-label">SIAKAD</p>
+            <p class="card-siakad-num">1.200 data</p>
+            <div class="siakad-table">
+              <div class="siakad-head">
+                <span class="icon-badge icon-badge--db icon-badge--29">
+                  <svg width="16" height="17"><use href="#sym-db"/></svg>
+                </span>
+                <span class="siakad-head-title">Migrasi data</span>
+              </div>
+              <div class="siakad-row">
+                <span class="bar-a"></span>
+                <span class="bar-b"></span>
+                <svg width="11" height="9"><use href="#sym-tick-green"/></svg>
+              </div>
+              <div class="siakad-row">
+                <span class="bar-a"></span>
+                <span class="bar-b"></span>
+                <svg width="11" height="9"><use href="#sym-tick-green"/></svg>
+              </div>
+              <div class="siakad-row">
+                <span class="bar-a"></span>
+                <span class="bar-b"></span>
+                <svg width="11" height="9"><use href="#sym-tick-green"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mid Right: Teknologi Next.js / Laravel -->
+          <div class="float-card card-stack">
+            <span class="icon-badge icon-badge--code icon-badge--50">
+              <svg width="28" height="24"><use href="#sym-code"/></svg>
+            </span>
+            <p class="card-stack-title">Next.js</p>
+            <p class="card-stack-sub">Laravel</p>
+          </div>
+
+          <!-- Bottom Right: Pelayanan desa / SID Banjarsari -->
+          <div class="float-card card-desa">
+            <div class="desa-scene">
+              <span class="desa-sun"></span>
+              <svg class="desa-hills" viewBox="0 0 262 64" preserveAspectRatio="none">
+                <path d="M0 25C33.333 -0.333 72.667 -2.667 118 18C163.333 38.667 211.333 32.667 262 0V52C262 60 258 64 250 64H12C4 64 0 60 0 52V25Z" fill="#2D9777"/>
+              </svg>
+              <svg class="desa-fields" viewBox="0 0 262 59" preserveAspectRatio="none">
+                <path d="M0 0C54.667 39.333 108.667 48.333 162 27C215.333 5.667 248.667 9.333 262 38V49C262 55.667 258 59 250 59H12C4 59 0 55.667 0 49V0Z" fill="#175E5A"/>
+              </svg>
+              <span class="icon-badge icon-badge--city icon-badge--57 desa-icon">
+                <svg width="31" height="30"><use href="#sym-city"/></svg>
+              </span>
+            </div>
+            <p class="card-desa-title">SID Banjarsari</p>
+            <p class="card-desa-sub">OpenSID &nbsp;/&nbsp; PHP &amp; MySQL</p>
+          </div>
+
+          <!-- Bottom Left Back: Laboratorium UMP -->
+          <div class="float-card card-lab">
+            <span class="icon-badge icon-badge--pc icon-badge--47">
+              <svg width="26" height="24"><use href="#sym-pc"/></svg>
+            </span>
+            <div>
+              <p class="card-lab-title">Laboratorium UMP</p>
+              <p class="card-lab-sub">Instalasi 30 PC</p>
+            </div>
+          </div>
+
+          <!-- Bottom Left Front: Pendidikan IPK 3,76 -->
+          <div class="float-card card-edu">
+            <span class="icon-badge icon-badge--edu icon-badge--48">
+              <svg width="27" height="21"><use href="#sym-edu"/></svg>
+            </span>
+            <div>
+              <p class="card-edu-title">Teknologi Informasi</p>
+              <p class="card-edu-sub">IPK 3,76</p>
+            </div>
+          </div>
+
+          <!-- Bottom Center: Distribusi lisensi -->
+          <div class="float-card card-dist">
+            <p class="card-dist-title">Distribusi lisensi</p>
+            <hr class="card-dist-divider">
+            <div class="card-dist-row">
+              <span class="icon-badge icon-badge--check icon-badge--40">
+                <svg width="22" height="17"><use href="#sym-check"/></svg>
+              </span>
+              <div>
+                <p class="card-dist-num">600+ pesanan</p>
+                <p class="card-dist-sub">UHex</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Floating Mini-Cards (matches FigCraft Portofolio • 375) -->
+        <div class="hero-collage hero-collage--mobile" aria-hidden="true">
+          <div class="float-card mcard-uhex">
+            <span class="icon-badge icon-badge--hex icon-badge--36">
+              <svg width="20" height="24"><use href="#sym-hex"/></svg>
+            </span>
+            <p class="mcard-uhex-title">UHex</p>
+          </div>
+
+          <div class="float-card mcard-lisensi">
+            <p class="mcard-lisensi-num">600+</p>
+            <p class="mcard-lisensi-sub">lisensi</p>
+          </div>
+
+          <div class="float-card mcard-desa">
+            <span class="icon-badge icon-badge--city icon-badge--34">
+              <svg width="19" height="18"><use href="#sym-city"/></svg>
+            </span>
+            <p class="mcard-desa-title">SID Banjarsari</p>
+          </div>
+
+          <div class="float-card mcard-edu">
+            <span class="icon-badge icon-badge--edu icon-badge--36">
+              <svg width="20" height="16"><use href="#sym-edu"/></svg>
+            </span>
+            <p class="mcard-edu-title">IPK 3,76</p>
+          </div>
+
+          <div class="float-card mcard-stack">
+            <span class="icon-badge icon-badge--code icon-badge--34">
+              <svg width="19" height="16"><use href="#sym-code"/></svg>
+            </span>
+            <p class="mcard-stack-title">Next.js</p>
+          </div>
+        </div>
+
+        <!-- Center Hero Copy -->
+        <div class="hero-center">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-inner">
+              <span class="eyebrow-pill-text">Full-Stack Web Developer</span>
+            </span>
+          </span>
+
+          <h1 class="hero-title" id="hero-title">
+            Satria Fadhil<br>Muhammad
+          </h1>
+
+          <p class="hero-intro">
+            Saya mengembangkan aplikasi web dengan Laravel dan Next.js, dari layanan surat desa sampai sistem penjualan lisensi digital.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#proyek">Lihat proyek</a>
+            <a class="btn btn--soft" href="#kontak">Hubungi saya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PROYEK -->
+    <section class="section section--projects" id="proyek" aria-labelledby="proyek-title" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-inner">
+              <span class="eyebrow-pill-text">Proyek</span>
+            </span>
+          </span>
+          <h2 class="section-title" id="proyek-title">Produk digital dan layanan desa</h2>
+          <p class="section-desc">
+            Dua aplikasi yang saya kelola dari pengembangan hingga pelatihan dan dukungan pengguna.
+          </p>
+        </div>
+
+        <!-- Interactive Project Switcher (matches FigCraft Tab proyek) -->
+        <div class="projects-tabs" role="tablist" aria-label="Pilih proyek">
+          <button
+            type="button"
+            class="project-tab is-active"
+            role="tab"
+            id="tab-uhex"
+            aria-selected="true"
+            aria-controls="panel-uhex"
+            data-project-index="0"
+          >
+            <span class="icon-badge icon-badge--hex icon-badge--24" aria-hidden="true">
+              <svg width="14" height="16"><use href="#sym-hex"/></svg>
+            </span>
+            <span>UHex</span>
+          </button>
+
+          <button
+            type="button"
+            class="project-tab"
+            role="tab"
+            id="tab-banjarsari"
+            aria-selected="false"
+            aria-controls="panel-banjarsari"
+            tabindex="-1"
+            data-project-index="1"
+          >
+            <span class="icon-badge icon-badge--city icon-badge--24" aria-hidden="true">
+              <svg width="14" height="14"><use href="#sym-city"/></svg>
+            </span>
+            <span>SID Banjarsari</span>
+          </button>
+        </div>
+
+        <div class="projects-viewport" id="projects-viewport">
+          <div class="projects-track" id="projects-track" data-active-index="0">
+            <!-- Slide 1: UHex -->
+            <article
+              class="project-slide project-slide--uhex"
+              role="tabpanel"
+              id="panel-uhex"
+              aria-labelledby="tab-uhex"
+              aria-hidden="false"
+            >
+              <div class="project-content">
+                <span class="icon-badge icon-badge--hex icon-badge--48 project-icon" aria-hidden="true">
+                  <svg width="26" height="31"><use href="#sym-hex"/></svg>
+                </span>
+                <h3 class="project-title">UHex</h3>
+                <p class="project-summary">
+                  Saya membangun sistem distribusi produk digital dari nol. Saya menghubungkan kanal penjualan, mengelola transaksi, dan mengamankan server.
+                </p>
+
+                <ul class="project-highlights">
+                  <li>
+                    <svg class="highlight-sparkle" width="12" height="11" aria-hidden="true"><use href="#sym-sparkle"/></svg>
+                    <span>600+ lisensi terjual dalam 600+ pesanan</span>
+                  </li>
+                  <li>
+                    <svg class="highlight-sparkle" width="12" height="11" aria-hidden="true"><use href="#sym-sparkle"/></svg>
+                    <span>28.000+ tayangan dan 11.200+ klik di Lynk.id</span>
+                  </li>
+                  <li>
+                    <svg class="highlight-sparkle" width="12" height="11" aria-hidden="true"><use href="#sym-sparkle"/></svg>
+                    <span>1.300+ pengguna aktif di komunitas</span>
+                  </li>
+                </ul>
+
+                <a class="project-cta" href="https://uhex.my.id/" target="_blank" rel="noopener noreferrer">
+                  Buka uhex.my.id
+                </a>
+              </div>
+
+              <div class="project-visual" aria-hidden="true">
+                <!-- 9-petal orange flower (Bunga jingga) -->
+                <svg class="flower-graphic" viewBox="-310 -310 620 620" fill="none">
+                  <defs>
+                    <linearGradient id="petal-grad-1" x1="12%" y1="10%" x2="95%" y2="58%">
+                      <stop offset="0%" stop-color="#FFBC53"/>
+                      <stop offset="33%" stop-color="#FFA02F"/>
+                      <stop offset="67%" stop-color="#FF7911"/>
+                      <stop offset="100%" stop-color="#CE4A05"/>
+                    </linearGradient>
+                    <filter id="petal-shadow-1" x="-25%" y="-25%" width="150%" height="150%">
+                      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#801E09" flood-opacity="0.23"/>
+                    </filter>
+                  </defs>
+                  <g transform="rotate(14)">
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(0)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(40)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(80)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(120)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(160)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(200)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(240)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(280)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-1)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-1)" transform="rotate(320)"/>
+                  </g>
+                </svg>
+
+                <!-- Phone Device Mockup -->
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <span class="phone-island"></span>
+                    <div class="phone-app-header">
+                      <span class="icon-badge icon-badge--hex icon-badge--phone-head">
+                        <svg width="21" height="25"><use href="#sym-hex"/></svg>
+                      </span>
+                      <span class="phone-app-name">UHex</span>
+                    </div>
+
+                    <div class="phone-banner phone-banner--uhex">
+                      <span class="phone-banner-label">Lisensi terjual</span>
+                      <span class="phone-banner-val phone-banner-val--lg">600+</span>
+                    </div>
+
+                    <p class="phone-section-label">Kanal penjualan</p>
+
+                    <div class="phone-list-item">
+                      <span class="icon-badge icon-badge--hex icon-badge--phone-row">
+                        <svg width="21" height="25"><use href="#sym-hex"/></svg>
+                      </span>
+                      <div class="phone-list-text">
+                        <p class="phone-item-title">Lynk.id</p>
+                        <p class="phone-item-sub">28.000+ tayangan</p>
+                      </div>
+                    </div>
+
+                    <div class="phone-list-item">
+                      <span class="icon-badge icon-badge--check icon-badge--phone-row">
+                        <svg width="20" height="16"><use href="#sym-check"/></svg>
+                      </span>
+                      <div class="phone-list-text">
+                        <p class="phone-item-title">Pesanan</p>
+                        <p class="phone-item-sub">600+ pesanan</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2: SID Banjarsari -->
+            <article
+              class="project-slide project-slide--banjarsari"
+              role="tabpanel"
+              id="panel-banjarsari"
+              aria-labelledby="tab-banjarsari"
+              aria-hidden="true"
+            >
+              <div class="project-content">
+                <span class="icon-badge icon-badge--city icon-badge--48 project-icon" aria-hidden="true">
+                  <svg width="26" height="25"><use href="#sym-city"/></svg>
+                </span>
+                <h3 class="project-title">SID Banjarsari</h3>
+                <p class="project-summary">
+                  Saya menerapkan sistem informasi untuk membantu perangkat Desa Banjarsari mengelola data penduduk dan melayani permintaan surat.
+                </p>
+
+                <ul class="project-highlights">
+                  <li>
+                    <svg class="highlight-sparkle" width="12" height="11" aria-hidden="true"><use href="#sym-sparkle"/></svg>
+                    <span>OpenSID, PHP dan MySQL</span>
+                  </li>
+                  <li>
+                    <svg class="highlight-sparkle" width="12" height="11" aria-hidden="true"><use href="#sym-sparkle"/></svg>
+                    <span>Penyesuaian modul layanan dan server</span>
+                  </li>
+                  <li>
+                    <svg class="highlight-sparkle" width="12" height="11" aria-hidden="true"><use href="#sym-sparkle"/></svg>
+                    <span>Pelatihan untuk perangkat desa</span>
+                  </li>
+                </ul>
+
+                <a class="project-cta" href="https://desabanjarsari.web.id/" target="_blank" rel="noopener noreferrer" tabindex="-1">
+                  Buka desabanjarsari.web.id
+                </a>
+              </div>
+
+              <div class="project-visual" aria-hidden="true">
+                <svg class="flower-graphic" viewBox="-310 -310 620 620" fill="none">
+                  <defs>
+                    <linearGradient id="petal-grad-2" x1="12%" y1="10%" x2="95%" y2="58%">
+                      <stop offset="0%" stop-color="#FFBC53"/>
+                      <stop offset="33%" stop-color="#FFA02F"/>
+                      <stop offset="67%" stop-color="#FF7911"/>
+                      <stop offset="100%" stop-color="#CE4A05"/>
+                    </linearGradient>
+                    <filter id="petal-shadow-2" x="-25%" y="-25%" width="150%" height="150%">
+                      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#801E09" flood-opacity="0.23"/>
+                    </filter>
+                  </defs>
+                  <g transform="rotate(14)">
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(0)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(40)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(80)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(120)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(160)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(200)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(240)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(280)"/>
+                    <rect x="-69.235" y="-15.5" width="138.47" height="311.1" rx="69.235" fill="url(#petal-grad-2)" stroke="rgba(255,220,156,0.4)" stroke-width="2" filter="url(#petal-shadow-2)" transform="rotate(320)"/>
+                  </g>
+                </svg>
+
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <span class="phone-island"></span>
+                    <div class="phone-app-header">
+                      <span class="icon-badge icon-badge--city icon-badge--phone-head">
+                        <svg width="21" height="20"><use href="#sym-city"/></svg>
+                      </span>
+                      <span class="phone-app-name">Banjarsari</span>
+                    </div>
+
+                    <div class="phone-banner phone-banner--banjarsari">
+                      <span class="phone-banner-label">Sistem Informasi</span>
+                      <span class="phone-banner-val phone-banner-val--md">Desa Banjarsari</span>
+                    </div>
+
+                    <p class="phone-section-label">Layanan desa</p>
+
+                    <div class="phone-list-item">
+                      <span class="icon-badge icon-badge--edu icon-badge--phone-row">
+                        <svg width="22" height="17"><use href="#sym-edu"/></svg>
+                      </span>
+                      <div class="phone-list-text">
+                        <p class="phone-item-title">Persuratan</p>
+                        <p class="phone-item-sub">Surat keterangan</p>
+                      </div>
+                    </div>
+
+                    <div class="phone-list-item">
+                      <span class="icon-badge icon-badge--city icon-badge--phone-row">
+                        <svg width="21" height="20"><use href="#sym-city"/></svg>
+                      </span>
+                      <div class="phone-list-text">
+                        <p class="phone-item-title">Kependudukan</p>
+                        <p class="phone-item-sub">Administrasi warga</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PENGALAMAN -->
+    <section class="section section--experience" id="pengalaman" aria-labelledby="pengalaman-title" data-reveal>
+      <div class="container container--narrow">
+        <div class="section-header section-header--compact">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-inner">
+              <span class="eyebrow-pill-text">Pengalaman</span>
+            </span>
+          </span>
+          <h2 class="section-title" id="pengalaman-title">Riwayat kerja</h2>
+        </div>
+
+        <ol class="experience-list">
+          <li class="experience-item">
+            <div class="exp-meta">
+              <span class="icon-badge icon-badge--hex icon-badge--exp" aria-hidden="true">
+                <svg width="27" height="32"><use href="#sym-hex"/></svg>
+              </span>
+              <div class="exp-org-block">
+                <p class="exp-period">Sep 2026 – Des 2026</p>
+                <p class="exp-org">UHex</p>
+              </div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Founder &amp; Full-Stack Web Developer</h3>
+              <p class="exp-desc">
+                Saya merancang dan merawat uhex.my.id, dari antarmuka, backend, dan basis data hingga keamanan VPS dan Cloudflare. Saya mengintegrasikan kanal penjualan untuk memproses 600+ pesanan dan menjual 600+ lisensi. Saya juga memperbaiki bug dan memberi dukungan teknis langsung kepada komunitas dengan 1.300+ pengguna aktif.
+              </p>
+            </div>
+          </li>
+
+          <li class="experience-item">
+            <div class="exp-meta">
+              <span class="icon-badge icon-badge--pc icon-badge--exp" aria-hidden="true">
+                <svg width="27" height="25"><use href="#sym-pc"/></svg>
+              </span>
+              <div class="exp-org-block">
+                <p class="exp-period">Agu 2026 – Sep 2026</p>
+                <p class="exp-org">CV. PGA GROUP</p>
+              </div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">IT Support &amp; Hardware Technician</h3>
+              <p class="exp-desc">
+                Saya memasang sistem operasi, driver, dan aplikasi pada 30 PC di laboratorium Universitas Muhammadiyah Purworejo. Di SMA dan SMP Islam Al-Kahfi Somalangu, saya memasang, menguji, dan memperbaiki komputer kantor serta menangani pengadaan laptop.
+              </p>
+            </div>
+          </li>
+
+          <li class="experience-item">
+            <div class="exp-meta">
+              <span class="icon-badge icon-badge--city icon-badge--exp" aria-hidden="true">
+                <svg width="27" height="26"><use href="#sym-city"/></svg>
+              </span>
+              <div class="exp-org-block">
+                <p class="exp-period">Jan 2026 – Feb 2026</p>
+                <p class="exp-org">Pemerintah Desa Banjarsari</p>
+              </div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Web Developer</h3>
+              <p class="exp-desc">
+                Saya menyiapkan server dan domain desabanjarsari.web.id, lalu menerapkan OpenSID dengan PHP dan MySQL untuk administrasi kependudukan dan layanan surat. Saya menyesuaikan modul, menjaga keamanan dan stabilitas akses, serta melatih perangkat desa mengoperasikan sistem.
+              </p>
+            </div>
+          </li>
+
+          <li class="experience-item">
+            <div class="exp-meta">
+              <span class="icon-badge icon-badge--db icon-badge--exp" aria-hidden="true">
+                <svg width="26" height="28"><use href="#sym-db"/></svg>
+              </span>
+              <div class="exp-org-block">
+                <p class="exp-period">Okt 2024 – Des 2024</p>
+                <p class="exp-org">Universitas Muhammadiyah Purworejo</p>
+              </div>
+            </div>
+            <div class="exp-body">
+              <h3 class="exp-role">Database Migration Staff</h3>
+              <p class="exp-desc">
+                Saya membantu memindahkan data SIAKAD dari situs lama ke portal baru universitas. Saya membersihkan, menyesuaikan, dan memvalidasi sekitar 1.200 catatan akademik agar sesuai dengan struktur basis data baru.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PENDIDIKAN -->
+    <section class="section section--education" id="pendidikan" aria-labelledby="pendidikan-title" data-reveal>
+      <div class="container">
+        <div class="section-header section-header--compact">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-inner">
+              <span class="eyebrow-pill-text">Pendidikan</span>
+            </span>
+          </span>
+          <h2 class="section-title" id="pendidikan-title">Studi dan penelitian</h2>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-left">
+            <div class="edu-top">
+              <span class="icon-badge icon-badge--edu icon-badge--edu-lg" aria-hidden="true">
+                <svg width="32" height="25"><use href="#sym-edu"/></svg>
+              </span>
+              <div>
+                <p class="edu-period">Feb 2022 – Okt 2026</p>
+                <p class="edu-gpa">IPK 3,76</p>
+              </div>
+            </div>
+
+            <h3 class="edu-degree">S1 Teknologi Informasi</h3>
+            <p class="edu-campus">Universitas Muhammadiyah Purworejo</p>
+            <p class="edu-note">
+              Pada semester tiga, saya mengikuti pertukaran mahasiswa di Universitas Putra Bangsa.
+            </p>
+          </div>
+
+          <div class="edu-divider" aria-hidden="true"></div>
+
+          <div class="edu-right">
+            <h3 class="edu-pub-heading">Publikasi ilmiah</h3>
+            <p class="edu-pub-desc">
+              Saya lulus melalui publikasi penelitian di jurnal terakreditasi Sinta 3.
+            </p>
+            <blockquote class="edu-pub-quote">
+              “Analisis Sentimen Koperasi Desa Merah Putih Pada Platform X Menggunakan Naive Bayes dan Support Vector Machine”
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: KEAHLIAN DAN BAHASA -->
+    <section class="section section--skills" id="keahlian" aria-labelledby="keahlian-title" data-reveal>
+      <div class="container container--narrow">
+        <div class="section-header section-header--compact">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-inner">
+              <span class="eyebrow-pill-text">Keahlian</span>
+            </span>
+          </span>
+          <h2 class="section-title" id="keahlian-title">Keahlian teknis</h2>
+        </div>
+
+        <ul class="skills-grid">
+          <li class="skill-card">
+            <span class="skill-name">Backend Development</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Frontend Development</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Next.js</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">PHP</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">DevOps</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Version Control (Git, SVN, HG)</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Microsoft Excel</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Microsoft Word</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Reverse Engineering</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+          <li class="skill-card">
+            <span class="skill-name">Figma Design</span>
+            <span class="skill-level skill-level--mid">Menengah</span>
+          </li>
+        </ul>
+
+        <div class="languages-block">
+          <h3 class="languages-title">Bahasa</h3>
+          <ul class="languages-grid">
+            <li class="lang-card">
+              <span class="lang-name">Bahasa Indonesia</span>
+              <span class="lang-level">Sehari-hari</span>
+            </li>
+            <li class="lang-card">
+              <span class="lang-name">Bahasa Inggris</span>
+              <span class="lang-level">Kerja profesional</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: PROFIL -->
+    <section class="section section--profile" id="profil" aria-labelledby="profil-title" data-reveal>
+      <div class="container">
+        <div class="section-header section-header--profile">
+          <span class="eyebrow-pill">
+            <span class="eyebrow-pill-inner">
+              <span class="eyebrow-pill-text">Profil</span>
+            </span>
+          </span>
+          <h2 class="section-title" id="profil-title">Tentang saya</h2>
+          <p class="profile-summary">
+            Saya lulusan S1 Teknologi Informasi Universitas Muhammadiyah Purworejo. Saya menghubungkan antarmuka dengan backend PHP dan basis data SQL/MySQL, menelusuri bug, serta menjaga keamanan server. Saya ingin mengembangkan sistem internal untuk membantu perusahaan memantau kinerja dan mutu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: KONTAK -->
+    <section class="section section--contact" id="kontak" aria-labelledby="kontak-title" data-reveal>
+      <div class="container">
+        <div class="contact-banner">
+          <!-- Sparkles matching FigCraft Kontak langsung -->
+          <div class="contact-sparkles" aria-hidden="true">
+            <svg class="sp sp-tr-lg" width="140" height="122"><use href="#sym-sparkle"/></svg>
+            <svg class="sp sp-tr-amber" width="42" height="37"><use href="#sym-sparkle"/></svg>
+            <svg class="sp sp-tr-lilac" width="26" height="23"><use href="#sym-sparkle"/></svg>
+
+            <svg class="sp sp-bl-lg" width="140" height="122"><use href="#sym-sparkle"/></svg>
+            <svg class="sp sp-bl-amber" width="42" height="37"><use href="#sym-sparkle"/></svg>
+            <svg class="sp sp-bl-lilac" width="26" height="23"><use href="#sym-sparkle"/></svg>
+          </div>
+
+          <h2 class="contact-title" id="kontak-title">Hubungi saya</h2>
+          <p class="contact-location">Purworejo, Jawa Tengah, Indonesia</p>
+
+          <div class="contact-actions">
+            <a class="contact-btn contact-btn--primary" href="mailto:help.satriafm@gmail.com">
+              help.satriafm@gmail.com
+            </a>
+            <a class="contact-btn contact-btn--outline" href="tel:+6281392505865">
+              +62 81392505865
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand-link footer-brand" href="#beranda" aria-label="Satria - Kembali ke beranda">
+        <svg class="brand-mark" width="30" height="25" aria-hidden="true" focusable="false">
+          <use href="#sym-brand"/>
+        </svg>
+        <span class="brand-name">satria</span>
+      </a>
+
+      <p class="footer-copy">© 2026 Satria Fadhil Muhammad</p>
+
+      <a class="footer-top-btn" href="#beranda">Kembali ke atas</a>
+    </div>
+  </footer>
+</body>
+</html>
