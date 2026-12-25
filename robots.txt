@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://satriafadhilmuhammadwebdev.netlify.app/sitemap.xml

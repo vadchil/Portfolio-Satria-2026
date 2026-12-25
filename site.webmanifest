@@ -1,0 +1,18 @@
+{
+  "name": "Satria Fadhil Muhammad | Full-Stack Web Developer",
+  "short_name": "Satria Portfolio",
+  "description": "Portofolio Satria Fadhil Muhammad, Full-Stack Web Developer dengan Laravel dan Next.js.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#582AF0",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
