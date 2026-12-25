@@ -24,19 +24,19 @@ A lightweight, zero-dependency, SEO-ready personal portfolio built with semantic
 
 ```text
 Portfolio-Satria-2026/
-??? index.html          # Semantic markup, SEO/JSON-LD metadata, and inline SVG sprite
-??? styles.css          # Design tokens (:root), responsive layouts, and motion rules
-??? script.js           # Project tabs/swipe, mobile menu dialog, and scroll animations
-??? assets/
-?   ??? halftone.svg    # Repeating background dot texture
-?   ??? og-preview.png  # Open Graph / social preview image (1200x630)
-??? favicon.svg         # Site tab icon
-??? site.webmanifest    # Web app manifest metadata
-??? sitemap.xml         # XML sitemap for search engines
-??? robots.txt          # Search engine crawling rules and sitemap pointer
-??? netlify.toml        # Netlify publish config, security headers, caching, and redirects
-??? CONTRIBUTING.md     # Contribution and local testing guide
-??? LICENSE             # MIT License
+├── index.html          # Semantic markup, SEO/JSON-LD metadata, and inline SVG sprite
+├── styles.css          # Design tokens (:root), responsive layouts, and motion rules
+├── script.js           # Project tabs/swipe, mobile menu dialog, and scroll animations
+├── assets/
+│   ├── halftone.svg    # Repeating background dot texture
+│   └── og-preview.png  # Open Graph / social preview image (1200x630)
+├── favicon.svg         # Site tab icon
+├── site.webmanifest    # Web app manifest metadata
+├── sitemap.xml         # XML sitemap for search engines
+├── robots.txt          # Search engine crawling rules and sitemap pointer
+├── netlify.toml        # Netlify publish config, security headers, caching, and redirects
+├── CONTRIBUTING.md     # Contribution and local testing guide
+└── LICENSE             # MIT License
 ```
 
 ## Local Development
