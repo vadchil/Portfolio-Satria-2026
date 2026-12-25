@@ -1,4 +1,4 @@
-# Contributing to Daily Portfolio
+# Contributing to Portfolio Satria 2026
 
 Thank you for your interest in contributing. This repository intentionally stays lightweight with zero runtime dependencies and no build step.
 

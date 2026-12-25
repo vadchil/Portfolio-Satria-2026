@@ -1,4 +1,4 @@
-# Daily Portfolio
+# Portfolio Satria 2026
 
 A lightweight, zero-dependency personal portfolio built with semantic HTML, modern CSS, and vanilla JavaScript. Designed to be fast, responsive from `375px` mobile screens to `1440px+` desktops, and deployable directly to Netlify without a build step.
 
@@ -14,7 +14,7 @@ A lightweight, zero-dependency personal portfolio built with semantic HTML, mode
 ## Project Structure
 
 ```text
-Daily-Portfolio/
+Portfolio-Satria-2026/
 ├── index.html          # Semantic page markup, content, and inline SVG symbol sprite
 ├── styles.css          # Design tokens (:root), responsive layouts, and motion rules
 ├── script.js           # Project tabs/swipe, mobile menu dialog, and scroll animations
